@@ -1,0 +1,50 @@
+This repository contains multiple AWS cloud projects such as EC2, S3, VPC, and 3-Tier Architecture.
+AWS-Projects/
+│
+├── EC2-Project/
+│   ├── README.md
+│   └── ec2_screenshot.png
+│
+├── S3-Project/
+│   ├── README.md
+│   └── s3_screenshot.png
+│
+├── VPC-Project/
+│   ├── README.md
+│   └── vpc_diagram.png
+│
+├── 3Tier-Architecture/
+│   ├── README.md
+│   └── aws_3tier_architecture.png
+│
+└── main-README.md
+
+
+
+# AWS Projects
+
+This repository contains multiple AWS cloud solution architecture projects:
+
+- **EC2 Project** → Launch and configure EC2 instance with Apache web server  
+- **S3 Project** → Create S3 bucket, configure static website hosting  
+- **VPC Project** → Build custom VPC with subnets, routing, and security groups  
+- **3-Tier Architecture** → Full AWS architecture with EC2, RDS, Load Balancer  
+
+Each project has its own folder with details, diagrams, and screenshots.
+
+
+# AWS EC2 Project
+
+## Description
+इस project में AWS EC2 instance create और configure किया गया है:
+- EC2 instance बनाया
+- Apache web server install किया
+- Website deploy की
+
+## Architecture Diagram
+![EC2 Setup](ec2_screenshot.png)
+
+## Skills Used
+- AWS EC2
+- Linux
+- Networking
